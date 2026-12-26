@@ -33,11 +33,11 @@ for i, suit in ipairs(suits) do
 		},
 		palettes = {},
 	}
-	
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_oldschool_'..suit], {key = 'toga_oldschool_og', ranks = ranks, display_ranks = dranks, atlas = rog.key,})
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_oldschool_'..suit], {key = 'toga_oldschool_lc', ranks = ranks, display_ranks = dranks, atlas = rlc.key,})
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_oldschool_'..suit], {key = 'toga_oldschool_hc', ranks = ranks, display_ranks = dranks, atlas = rhc.key,})
-	
+
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_oldschool_'..suit], {key = 'toga_oldschool_og', ranks = ranks, display_ranks = dranks, atlas = rog.key,})
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_oldschool_'..suit], {key = 'toga_oldschool_lc', ranks = ranks, display_ranks = dranks, atlas = rlc.key,})
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_oldschool_'..suit], {key = 'toga_oldschool_hc', ranks = ranks, display_ranks = dranks, atlas = rhc.key,})
+
 	-- Modern cards.
 	SMODS.DeckSkin {
 		key = "modern_"..suit,
@@ -47,11 +47,11 @@ for i, suit in ipairs(suits) do
 		},
 		palettes = {},
 	}
-	
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_modern_'..suit], {key = 'toga_modern_default', ranks = ranks, display_ranks = dranks, atlas = mclassic.key,})
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_modern_'..suit], {key = 'toga_modern_hearts', ranks = ranks, display_ranks = dranks, atlas = mhearts.key,})
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_modern_'..suit], {key = 'toga_modern_seasons', ranks = ranks, display_ranks = dranks, atlas = mseason.key,})
-	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_modern_'..suit], {key = 'toga_modern_largeprint', ranks = ranks, display_ranks = dranks, atlas = mlargep.key,})
+
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_modern_'..suit], {key = 'toga_modern_default', ranks = ranks, display_ranks = dranks, atlas = mclassic.key,})
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_modern_'..suit], {key = 'toga_modern_hearts', ranks = ranks, display_ranks = dranks, atlas = mhearts.key,})
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_modern_'..suit], {key = 'toga_modern_seasons', ranks = ranks, display_ranks = dranks, atlas = mseason.key,})
+	SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_modern_'..suit], {key = 'toga_modern_largeprint', ranks = ranks, display_ranks = dranks, atlas = mlargep.key,})
 end
 
 -- Initialize Bunco suits if present.
@@ -69,8 +69,8 @@ if buncoload then
 			},
 			palettes = {},
 		}
-		SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_oldschool_'..suit], {key = 'toga_oldschool_lc', ranks = ranks, display_ranks = dranks, atlas = rbuncolc.key,})
-		SMODS.DeckSkin.add_palette(SMODS.DeckSkins['toga_oldschool_'..suit], {key = 'toga_oldschool_hc', ranks = ranks, display_ranks = dranks, atlas = rbuncohc.key,})
+		SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_oldschool_'..suit], {key = 'toga_oldschool_lc', ranks = ranks, display_ranks = dranks, atlas = rbuncolc.key,})
+		SMODS.DeckSkin.add_palette(SMODS.DeckSkins['togads_oldschool_'..suit], {key = 'toga_oldschool_hc', ranks = ranks, display_ranks = dranks, atlas = rbuncohc.key,})
 	end
 end
 
@@ -81,14 +81,14 @@ if aikoload then
 		local og, lc, hc = { atlas_key = raikopure.key, pos = { x = suit == 'Hearts' and 0 or suit == 'Clubs' and 1 or suit == 'Diamonds' and 2 or suit == 'Spades' and 3, y = 0 }},
 						   { atlas_key = raikopure.key, pos = { x = suit == 'Hearts' and 0 or suit == 'Clubs' and 1 or suit == 'Diamonds' and 2 or suit == 'Spades' and 3, y = 1 }},
 						   { atlas_key = raikopure.key, pos = { x = suit == 'Hearts' and 0 or suit == 'Clubs' and 1 or suit == 'Diamonds' and 2 or suit == 'Spades' and 3, y = 2 }}
-		
-		for i, v in pairs(SMODS.DeckSkins['toga_oldschool_'..suit].palettes) do
+
+		for i, v in pairs(SMODS.DeckSkins['togads_oldschool_'..suit].palettes) do
 			if v.key == 'toga_oldschool_og' then v.akyrs_pure_suit = og
 			elseif v.key == 'toga_oldschool_lc' then v.akyrs_pure_suit = lc
 			elseif v.key == 'toga_oldschool_hc' then v.akyrs_pure_suit = hc
 			end
 		end
-		for i, v in pairs(SMODS.DeckSkins['toga_oldschool_'..suit].palette_map) do
+		for i, v in pairs(SMODS.DeckSkins['togads_oldschool_'..suit].palette_map) do
 			if v == 'toga_oldschool_og' then v.akyrs_pure_suit = og
 			elseif v == 'toga_oldschool_lc' then v.akyrs_pure_suit = lc
 			elseif v == 'toga_oldschool_hc' then v.akyrs_pure_suit = hc
